@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediReport - Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="client.css"> 
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MediReport</a>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="reports.html">Reports</a></li>
+          <li class="nav-item"><a class="nav-link" href="appointments.html">Appointments</a></li>
+          <li class="nav-item"><a class="nav-link active" href="profile.html">Profile</a></li>
+          <li class="nav-item"><a class="btn btn-danger ms-2" href="index.html">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="profile" class="container my-5">
+    <h1 class="mb-4">Patient Profile</h1>
+    <div class="card p-4">
+      <p><strong>Name:</strong> Sneha</p>
+      <p><strong>Age:</strong> 32</p>
+      <p><strong>Email:</strong> sneha.@email.com</p>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <a href="#" id="editProfileBtn" class="btn btn-outline-primary w-25 mt-3">Edit Profile</a>
+    </div>
+  </div>
+
+  <footer><p>&copy; 2023 HealthCare Nexus. All Rights Reserved.</p></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

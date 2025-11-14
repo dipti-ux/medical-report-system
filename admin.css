@@ -1,0 +1,37 @@
+body {
+  /* Set a common background color */
+  background-color: #e0f7fa; 
+  /* Using Bootstrap's default font family (which includes system fonts) */
+}
+
+.navbar-brand {
+  font-weight: bold;
+  /* Darker blue for contrast on the primary (blue) navbar */
+  color: #0d47a1 !important; 
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  /* Simple transition for a slight hover effect */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Style for the Patient Hero Section's background */
+header.bg-primary {
+  background-color: #1565c0 !important; 
+}
+
+/* Style for the Footer (Shared by all pages) */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  background: #1565c0; 
+  color: white;
+}

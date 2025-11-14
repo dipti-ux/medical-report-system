@@ -1,0 +1,39 @@
+body {
+  /* Adjusted color for better readability on white cards */
+  background-color: #e0f7fa; 
+}
+
+.navbar-brand {
+  font-weight: bold;
+  /* Darker blue for contrast */
+  color: #0d47a1 !important; 
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.dashboard {
+  margin-top: 40px;
+}
+
+/* Style for the Hero Section's background */
+header.bg-primary {
+  background-color: #1565c0 !important; /* A nice deep blue */
+}
+
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  text-align: center;
+  /* Matching a dark blue from the primary color scheme */
+  background: #1565c0; 
+  color: white;
+}
